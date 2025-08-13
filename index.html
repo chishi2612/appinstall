@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Install App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+    window.onload = function() {
+        // Change this to your plist direct download link from Google Drive
+        var plistUrl = "https://drive.google.com/uc?export=download&id=1qyuxwEak0oqOYZyHFQd3CsvGGvbXLjwH";
+        window.location.href = "itms-services://?action=download-manifest&url=" + encodeURIComponent(plistUrl);
+    };
+</script>
+</head>
+<body>
+    <p>Redirecting to app installation...</p>
+</body>
+</html>
